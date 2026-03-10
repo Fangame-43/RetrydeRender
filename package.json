@@ -1,0 +1,30 @@
+{
+  "name": "retryderender",
+  "version": "1.0.0",
+  "description": "Proyectito Con Plantilla",
+  "keywords": [
+    "node"
+  ],
+  "homepage": "https://github.com/Fangame-43/RetrydeRender#readme",
+  "bugs": {
+    "url": "https://github.com/Fangame-43/RetrydeRender/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fangame-43/RetrydeRender.git"
+  },
+  "license": "ISC",
+  "author": "Carlos S",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ./src/index.js",
+    "dev": "nodemon ./index.js"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
